@@ -1,0 +1,7 @@
+{
+  "name": "KilimoAI",
+  "description": "AI-driven agriculture advisory system for smallholder farmers in East Africa, providing crop disease diagnosis and climate-smart planting advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
